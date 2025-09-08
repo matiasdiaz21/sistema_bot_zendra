@@ -1,0 +1,24 @@
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de entorno
+.env
+.env.*
+!.env.example
+
+# Directorios de dependencias
+node_modules/
+
+# Archivos de depuración
+*.log
+npm-debug.log*
+
+# Archivos de configuración local
+*.local
+
+# Archivos de IDE
+.idea/
+.vscode/
+*.swp
+*.swo
